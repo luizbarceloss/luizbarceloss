@@ -1,9 +1,7 @@
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=61DAFB&center=true&vCenter=true&width=550&lines=Hello+World!;I'm+Luiz+Henrique;Computer+Science+Student;IT+Infrastructure+%26+Networking;Python+%26+Process+Automation" alt="Typing SVG" />
-  
-  <h1>Hello World, I'm Luiz Henrique! 🏆</h1>
+  <h1>Luiz Henrique</h1>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=61DAFB&center=true&vCenter=true&width=550&lines=Computer+Science+Student;IT+Infrastructure+%26+Networking;Python+%26+Process+Automation;Software+Development" alt="Typing SVG" />
+  <p>Computer Science • Infrastructure • Automation</p>
 </div>
 
 - 🎓 Computer Science student at the Catholic University of Brasília (UCB).
