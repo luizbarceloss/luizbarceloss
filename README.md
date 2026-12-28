@@ -17,8 +17,8 @@
 
   <table border="0" width="100%">
     <tr>
-      <td align="center" valign="middle" width="50%">
-        <img src="https://github-stats-extended.vercel.app/api?username=luizbarceloss&show_icons=true&theme=dark&include_all_commits=true&count_private=true" height="140px" alt="Luiz Stats" />
+      <td align="center" valign="middle" width="50%">   
+        <img src="https://github-stats-extended.vercel.app/api?username=luizbarceloss&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true" height="180px" alt="Luiz Stats" />
       </td>
       <td align="center" valign="middle" width="50%">
         <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExdmt1bWZ6b3lreWpnd2dyeDJtZWdmcTlyZ3gxMjlqdHNuN3JwZ2lpNCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/jRtZJvoWxWVJ7uF1cx/giphy.gif" height="255px" alt="GIF" style="border-radius: 10px;" />
